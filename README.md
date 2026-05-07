@@ -1,4 +1,4 @@
-# Individual-Assignment-4--> Pyhton lists and Tuples 
+# Individual-Assignment-4
 # Python List Projects
 
 ## Description
